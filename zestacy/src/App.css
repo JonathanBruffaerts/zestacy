@@ -1,0 +1,185 @@
+/* Base container */
+.app-container {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  font-family: Impact, sans-serif;
+  color: black;
+  background-image: url('assets/background.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 1.5rem;
+  overflow: hidden;
+}
+
+/* Blur overlay */
+.blur-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  z-index: 0;
+}
+
+/* Navigation */
+.nav-bar {
+  position: absolute;
+  top: 76px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 100px;
+  z-index: 1;
+}
+
+.nav-left,
+.nav-right {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-link {
+  font-size: 30px;
+  line-height: 61px;
+  color: #000;
+  text-decoration: none;
+}
+
+
+.contact {
+  width: 96px;
+  height: 36px;
+}
+
+.shop {
+  width: 96px;
+  height: 36px;
+}
+
+
+/* Hero section */
+.hero-section {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-top: 120px;
+  padding: 0 100px; /* matches nav-bar right padding */
+  text-align: left;
+  gap: 2rem;
+}
+
+/* Logo slightly lower than text */
+.hero-logo {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 40px; /* pushes logo slightly lower */
+}
+
+.logo-image {
+  width: 70%;
+  max-width: 100%;
+  height: auto;
+  margin-top: 180px;
+}
+
+/* Text block */
+.hero-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  position: relative;
+}
+
+.hero-title {
+  font-size: 120px;
+  font-weight: 500;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+/* Align with nav-bar right items */
+.hero-button {
+  font-size: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  color: black;
+  margin-top: 15rem;
+  align-self: flex-end;
+}
+/* Main content */
+.main-content {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+  margin-top: 6rem;
+  padding: 0 2rem;
+}
+
+@media (min-width: 768px) {
+  .main-content {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.main-text {
+  margin-left: 100px;
+  font-size: 30px;
+  line-height: 1.6;
+  margin-bottom: 150px;
+  margin-top: 200px;
+}
+
+/* Social section */
+.social-section {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 150px;
+}
+
+.social-heading {
+  font-size: 68px;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+.social-icons {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.social-icons img {
+  width: 100%;
+}
+
+/* Footer */
+.app-footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 6rem;
+  font-size: 30px;
+  font-weight: 600;
+  padding: 0 2rem;
+}
+
+.back-up {
+  text-decoration: none;
+  color: black;
+}

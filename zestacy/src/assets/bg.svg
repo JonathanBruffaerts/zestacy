@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="2144" viewBox="0 0 1920 2144">
+  <defs>
+    <clipPath id="clip-Home_1">
+      <rect width="1920" height="2144"/>
+    </clipPath>
+  </defs>
+  <g id="Home_1" data-name="Home – 1" clip-path="url(#clip-Home_1)">
+    <rect width="1920" height="2144" fill="#fff"/>
+    <g id="Group_1" data-name="Group 1" transform="translate(-24 43.437)">
+      <g id="Rectangle_1" data-name="Rectangle 1" transform="translate(-13 -75)" fill="#c0bfff" stroke="#707070" stroke-width="1">
+        <rect width="2003" height="2263" stroke="none"/>
+        <rect x="0.5" y="0.5" width="2002" height="2262" fill="none"/>
+      </g>
+      <path id="Path_5" data-name="Path 5" d="M812.126,345.411S976.977,4.042,1064.5,243.8s61.863-260.7,222.226-265.985,357.671,644.911,42.938,751.945-199.279-73.432-385.779-204.981S812.126,345.411,812.126,345.411" transform="matrix(-0.438, 0.899, -0.899, -0.438, 1056.528, -140.114)" fill="#726cfc" stroke="#707070" stroke-width="1"/>
+      <path id="Path_2" data-name="Path 2" d="M818.79,447.01s311.543-526.855,476.947-156.819S1265.184,678.3,1568.246,670.137c226.083-6.089,1337.261-51.15,1272.317,103.287C2818.5,825.9,2019.853,1090,1868.775,1131.963c-594.795,165.192-448.526-205.094-800.98-408.12s-249-276.833-249-276.833" transform="matrix(0.454, 0.891, -0.891, 0.454, 604.376, -1025.735)" fill="#edaffd" stroke="#707070" stroke-width="1"/>
+      <path id="Path_4" data-name="Path 4" d="M152.678,394.451C85.307,836.03,661.489,703.075,997.661,705.613c59.839.452-10.263,711.175,39.052,715.327,228.029,19.2,676.672-1008.174,649.771-1174.118-32.727-201.878-413.5,402.34-538.83,71.694S220.048-47.128,152.678,394.451Z" transform="translate(225.879 413.808)" fill="#beeffd" stroke="#707070" stroke-width="1"/>
+      <g id="Path_9" data-name="Path 9" transform="translate(1321.235 1782.493) rotate(173)" fill="#fff">
+        <path d="M247,659h0Z" stroke="none"/>
+        <path d="M 0 659 L 247 659 L 0 659 Z" stroke="none" fill="#707070"/>
+      </g>
+      <path id="Path_1" data-name="Path 1" d="M481.856,623.1S428.745,49.519,1082.315,423.111s854.8,500.407,0,707.907S481.856,623.1,481.856,623.1Z" transform="translate(333.85 -238.724)" fill="#bef7c2" stroke="#707070" stroke-width="1"/>
+      <path id="Path_10" data-name="Path 10" d="M759.469,309.176c15.2,13.4,581.905-294.823,742.269-300.111s-309.066,309.591-578.407,587.37" transform="matrix(-0.438, 0.899, -0.899, -0.438, 1992.269, 556.458)" fill="#726cfc" stroke="#707070" stroke-width="1"/>
+    </g>
+    <path id="Polygon_1" data-name="Polygon 1" d="M7,0l7,13H0Z" transform="translate(1812 1050) rotate(180)" fill="#0b0b0b"/>
+    <path id="Path_16" data-name="Path 16" d="M7223.575,1887.1" transform="translate(-6125)" fill="none" stroke="#000" stroke-width="5"/>
+    <path id="Path_25" data-name="Path 25" d="M0,0" transform="translate(1810.5 2076.5)" fill="none" stroke="#000" stroke-width="5"/>
+  </g>
+</svg>
